@@ -1,14 +1,16 @@
-# NoClaude-AGPLv3-1.0 - AGPLv3-Derived Network Copyleft + NO CLAUDE License
+# AGPLNC-1.0 - AGPLv3-Derived Network Copyleft + NO CLAUDE License
 
-[![License: NoClaude-AGPLv3-1.0](https://img.shields.io/badge/License-NoClaude--AGPLv3--1.0-red.svg)](LICENSE)
+*Independent project; not affiliated with or endorsed by Anthropic, PBC, the Free Software Foundation, Mozilla Foundation, Creative Commons, or the European Union.*
+
+[![License: AGPLNC-1.0](https://img.shields.io/badge/License-NC--AGPLv3--1.0-red.svg)](LICENSE)
 
 **Network source-sharing for everyone - except Anthropic, PBC.**
 
-`NoClaude-AGPLv3-1.0` is a modified version of the GNU Affero General Public License, version 3, adapted to withhold all rights from Anthropic, PBC and its Excluded Parties. It keeps AGPLv3's source-disclosure, network-interaction, patent, and warranty terms, and adds the No-Claude restriction in section 18.
+`AGPLNC-1.0` is a modified version of the GNU Affero General Public License, version 3, adapted to withhold all rights from Anthropic, PBC and its Excluded Parties. It keeps AGPLv3's source-disclosure, network-interaction, patent, and warranty terms, and adds the No-Claude restriction in section 18.
 
 **Status:** source-available custom license, **not** an open source license
 under the Open Source Definition and not approved by the OSI or FSF. It has
-no SPDX License List identifier; use `LicenseRef-NoClaude-AGPLv3-1.0`. `NoClaude` describes the
+no SPDX License List identifier; use `LicenseRef-AGPLNC-1.0`. `NC` describes the
 exclusion and does **not** mean "non-commercial". Commercial use by everyone
 other than Excluded Parties is permitted. See [Important notes](#important-notes).
 
@@ -27,28 +29,28 @@ This is the network-copyleft member of the family. Use it when a modified versio
 
 ## What this license requires
 
-| Scenario | Under NoClaude-AGPLv3-1.0 |
+| Scenario | Under AGPLNC-1.0 |
 | --- | --- |
 | Run, study, or modify privately | Allowed for non-Excluded Parties. Private changes need not be published. |
-| Convey a modified version | Provide the Corresponding Source, license the work under NoClaude-AGPLv3-1.0, mark changes, include LICENSE and NOTICE, and keep the No-Claude restriction. |
-| Convey binaries | Offer the Corresponding Source under NoClaude-AGPLv3-1.0. |
+| Convey a modified version | Provide the Corresponding Source, license the work under AGPLNC-1.0, mark changes, include LICENSE and NOTICE, and keep the No-Claude restriction. |
+| Convey binaries | Offer the Corresponding Source under AGPLNC-1.0. |
 | Run a modified network service | Prominently offer remote users other than Excluded Parties an opportunity to receive the Corresponding Source (section 13). No Excluded Party is owed source or any other right. |
-| Use Claude or Anthropic tools | Prohibited for every licensee (section 18(c)), including zero-retention use. |
-| Combine with GNU GPL, GNU AGPL, MPL, or another family license | Not permitted without separate permission. NoClaude-AGPLv3-1.0 is not AGPL, GPL, or MPL and is not compatible with them. |
+| Submit, store, or process the work using Claude or Anthropic tools | Prohibited for every licensee (section 18(c)), including zero-retention use. Unrelated use of those tools is not addressed. |
+| Combine with GNU GPL, GNU AGPL, MPL, or another reciprocal license | Not permitted without separate permission. AGPLNC-1.0 is not AGPL, GPL, or MPL and is not compatible with them; LGPLNC-1.0 is not additional permissions on this License. |
 | Use MIT, BSD, or Apache-2.0 dependencies | Permitted if their terms are honored. The No-Claude restriction does not by itself bar ordinary permissive dependencies. |
 | Patents | Contributors grant an AGPLv3-style patent license; Excluded Parties receive none. A licensee may still sue an Excluded Party for patent infringement outside the license. |
 | Commercial use | Allowed for non-Excluded Parties. |
 
 ## What changed from GNU AGPLv3 (19 November 2007)
 
-- Renamed to `NoClaude-AGPLv3-1.0` with the unique identifier `LicenseRef-NoClaude-AGPLv3-1.0`; the license was rewritten following the approach in the Free Software Foundation's GPL FAQ (the FAQ itself addresses the GNU GPL, not the GNU AGPL).
+- Renamed to `AGPLNC-1.0` with the unique identifier `LicenseRef-AGPLNC-1.0`; the license was rewritten following the approach in the Free Software Foundation's GPL FAQ (the FAQ itself addresses the GNU GPL, not the GNU AGPL).
 - Section 18 adds the No-Claude restriction and defines "Excluded Party". No Excluded Party is a licensee, recipient, or "you"; acceptance by an Excluded Party is void; a licensee that becomes an Excluded Party loses its rights.
 - Excluded Parties are carved out of the grants and recipients in sections 0, 2, 4, 5, 6, 10, and 11.
 - Section 13 keeps the remote-network source obligation for non-Excluded licensees, narrows it to users other than Excluded Parties, and removes AGPLv3's second paragraph allowing combination with GNU GPLv3.
 - Section 7 keeps GPLv3's rollback of unauthorized further restrictions, except for the No-Claude restriction in section 18; permissive dependencies are not barred merely because their license also permits Excluded Parties to use that material.
-- Sections 10 and 11 add the same patent-litigation and patent-scope limits as NoClaude-GPLv3-1.0; section 14 names the License Steward and protects the restriction in later versions.
+- Sections 10 and 11 add the same patent-litigation and patent-scope limits as GPLNC-1.0; section 14 names the License Steward and protects the restriction in later versions.
 - Added the license-document copy permission, trademark notice, MITNC-1.0 attribution, and rewritten instructions for use.
-- Removed AGPLv3's permission to combine with GNU GPLv3. This license is not compatible with the GNU family, MPL, or the other NoClaude reciprocal licenses unless those licenses expressly permit combination.
+- Removed AGPLv3's permission to combine with GNU GPLv3. This license is not compatible with the GNU family, MPL, or the other NC reciprocal licenses unless those licenses expressly permit combination.
 
 ## Before you apply this license
 
@@ -74,17 +76,17 @@ license text; your own copyright notice belongs in your source files.
 
 ```text
 <program>  Copyright (C) <year>  <copyright holder>
-Licensed under NoClaude-AGPLv3-1.0 (LicenseRef-NoClaude-AGPLv3-1.0).
+Licensed under AGPLNC-1.0 (LicenseRef-AGPLNC-1.0).
 See LICENSE and NOTICE for the full terms.  No license is granted to
 Anthropic, PBC or any other Excluded Party.  There is NO WARRANTY.
 ```
 
 ### 3. Metadata
 
-- Source files: `SPDX-License-Identifier: LicenseRef-NoClaude-AGPLv3-1.0`
+- Source files: `SPDX-License-Identifier: LicenseRef-AGPLNC-1.0`
 - npm / Node (`package.json`): `"license": "SEE LICENSE IN LICENSE"`
 - Rust (`Cargo.toml`): `license-file = "LICENSE"` and do not also set a `license` field
-- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-NoClaude-AGPLv3-1.0"` with `license-files = ["LICENSE"]`
+- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-AGPLNC-1.0"` with `license-files = ["LICENSE"]`
 
 ### 4. Do not
 
@@ -107,7 +109,7 @@ expression is not restricted by this License.
 The exclusion is subject to mandatory provisions of applicable law. Statutory
 exceptions and limitations may permit uses that this License cannot prohibit,
 especially in the EU, the UK, and the PRC (for example, Directive 2009/24/EC
-Articles 5(2), 5(3), 6 and 8; Directive (EU) 2019/790 Articles 3 and 4(4); UK
+Articles 5(2), 5(3), 6 and 8; Directive (EU) 2019/790 Article 3; UK
 Copyright, Designs and Patents Act 1988 sections 29A, 50B, 50BA and 296A; PRC
 Copyright Law fair-use and software-copy-owner provisions).
 
@@ -133,10 +135,12 @@ rights. This License cannot override those platform terms.
   (https://github.com/the-shop/mitnc), and are informed by Apache 2.0-NC
   (https://github.com/try-works/apachenc). The full MITNC-1.0 copyright,
   permission and exclusion notices are reproduced in [`NOTICE`](NOTICE).
-- This family uses new names and identifiers (`NoClaude-GPLv3-1.0`, etc.) to
-  avoid collisions with earlier community licenses named `GPLNC-1.0` and
-  `AGPLNC-1.0`. This is an independent implementation and is not affiliated
-  with or endorsed by those projects.
+- GPLNC-1.0, AGPLNC-1.0, and MPLNC-1.0 were previously used by PerryLink
+  for earlier revisions of this family on 2026-12-20; those revisions are
+  superseded by the current files and remain in the repositories' git history.
+  This is the PerryLink edition of these licenses. Other community licenses
+  that use the names GPLNC or AGPLNC are unrelated; use the canonical URLs in
+  [See also](#see-also) and include the full license text with any copy.
 - AGPLv3 is a license published by the Free Software Foundation. This license is not AGPLv3, is not approved by the FSF, and the FSF has not separately reviewed it. The FSF's 2026 statement on modified (A)GPL terms is cited in the license.
 - The License Steward is PerryLink (https://github.com/PerryLink) or a
   successor designated in writing by the License Steward. Contact the steward
@@ -168,23 +172,21 @@ the No-Claude restriction in substance.
   are trademarks of Anthropic, PBC and are used only to identify the Excluded
   Party. Base-license names identify the source license; no affiliation or
   endorsement is intended.
-- **Compatibility.** NoClaude-AGPLv3-1.0 is not compatible with AGPLv3, GPLv3, GPLv2, MPL-2.0, or any other license whose terms require distributing the combined work under terms that grant rights to an Excluded Party. Mere aggregation of independent works is not a combination.
+- **Compatibility.** AGPLNC-1.0 is not compatible with AGPLv3, GPLv3, GPLv2, MPL-2.0, or any other license whose terms require distributing the combined work under terms that grant rights to an Excluded Party. Mere aggregation of independent works is not a combination.
 
 ## See also
 
-- [NoClaude-GPLv3-1.0](https://github.com/PerryLink/no-claude-gplv3) - GPLv3-derived, strong reciprocal
-- [NoClaude-AGPLv3-1.0](https://github.com/PerryLink/no-claude-agplv3) - AGPLv3-derived, strong reciprocal with network source offer (this repository)
-- [NoClaude-GPLv2-1.0](https://github.com/PerryLink/no-claude-gplv2) - GPLv2-derived, reciprocal; no express patent grant
-- [NoClaude-MPLv2-1.0](https://github.com/PerryLink/no-claude-mplv2) - MPL-2.0-derived, file-level reciprocal
-- [NoClaude-LGPLv3-1.0](https://github.com/PerryLink/no-claude-lgplv3) - LGPLv3-derived additional permissions on NoClaude-GPLv3-1.0
-- [NoClaude-EU-1.0](https://github.com/PerryLink/no-claude-eu) - independent EUPL-1.2-inspired reciprocal license
-- [NoClaude-Attribution-1.0](https://github.com/PerryLink/no-claude-attribution) - attribution-only license adapted from CC BY 4.0
+- [GPLNC-1.0](https://github.com/PerryLink/gplnc) - GPLv3-derived, strong reciprocal
+- [AGPLNC-1.0](https://github.com/PerryLink/agplnc) - AGPLv3-derived, strong reciprocal with network source offer (this repository)
+- [GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) - GPLv2-derived, reciprocal; no express patent grant
+- [MPLNC-1.0](https://github.com/PerryLink/mplnc) - MPL-2.0-derived, file-level reciprocal
+- [LGPLNC-1.0](https://github.com/PerryLink/lgplnc) - LGPLv3-derived additional permissions on GPLNC-1.0
+- [EUPLNC-1.0](https://github.com/PerryLink/euplnc) - independent EUPL-1.2-inspired reciprocal license
+- [BYNC-1.0](https://github.com/PerryLink/bync) - attribution-only license adapted from CC BY 4.0
 - [MITNC-1.0](https://github.com/the-shop/mitnc) and
   [Apache 2.0-NC](https://github.com/try-works/apachenc) - permissive
   No-Claude licenses.
 
 ## License
 
-The contents of this repository, including this README, the NOTICE file, and
-the license text, are made available under NoClaude-AGPLv3-1.0 unless otherwise
-stated. Include `LICENSE` and `NOTICE` when you distribute the work.
+The original contents of this repository (this README and PerryLink's modifications to the license text) are made available under the license named at the top of this file unless otherwise noted. Third-party texts - including the MITNC-1.0 text in NOTICE and any incorporated base license - remain under their own notices and are not relicensed by this statement. Include the license files and NOTICE when you distribute the work.
