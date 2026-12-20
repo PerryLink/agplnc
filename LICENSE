@@ -1,7 +1,7 @@
 AGPLNC-1.0 - AGPLv3-Derived Network Copyleft + NO CLAUDE License
 ========== = ============== ======= ======== = == ====== =======
 
-SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+SPDX-License-Identifier: LicenseRef-PerryLink-AGPLNC-1.0
 
 Copyright (c) 2026 PerryLink (modifications).
 Portions Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
@@ -791,7 +791,7 @@ this License and the accompanying NOTICE file with the work, and include
 this notice in each source file (filling in the bracketed fields):
 
     <program>  Copyright (C) <year>  <copyright holder>
-    Licensed under AGPLNC-1.0 (LicenseRef-AGPLNC-1.0).
+    Licensed under AGPLNC-1.0 (LicenseRef-PerryLink-AGPLNC-1.0).
     See LICENSE and NOTICE for the full terms.  No license is granted to
     Anthropic, PBC or any other Excluded Party.  There is NO WARRANTY.
 
