@@ -4,7 +4,7 @@
 
 *PerryLink edition. Unrelated projects may use the same short license names; cite this license by its full URL and its unique LicenseRef identifier.*
 
-[![License: AGPLNC-1.0](https://img.shields.io/badge/License-NC--AGPLv3--1.0-red.svg)](LICENSE)
+[![License: LicenseRef-PerryLink-AGPLNC-1.0](https://img.shields.io/badge/license-LicenseRef--PerryLink--AGPLNC--1.0-red)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 [![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
 
@@ -182,6 +182,7 @@ the No-Claude restriction in substance.
 
 ## See also
 
+- [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) - canonical index with full LicenseRef-PerryLink-* identifiers, comparison, FAQ, and landing page.
 - [GPLNC-1.0](https://github.com/PerryLink/gplnc) - GPLv3-derived, strong reciprocal
 - [AGPLNC-1.0](https://github.com/PerryLink/agplnc) - AGPLv3-derived, strong reciprocal with network source offer (this repository)
 - [GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) - GPLv2-derived, reciprocal; no express patent grant
